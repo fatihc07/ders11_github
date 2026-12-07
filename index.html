@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>McDonald's | Lezzetin Tam Ortası</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Üst Menü (Carousel üstüne biner) -->
+  <nav class="navbar navbar-expand-lg fixed-top mc-navbar py-2">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <svg width="38" height="32" viewBox="0 0 40 34" fill="none" aria-label="McDonald's Logo">
+          <path d="M27.5 3C32.2 3 36 15.1 36 30H31.2C31.2 17.5 28.8 8.2 26.2 8.2C23.6 8.2 21.8 16.5 21.8 27.5H18.2C18.2 16.5 16.4 8.2 13.8 8.2C11.2 8.2 8.8 17.5 8.8 30H4C4 15.1 7.8 3 12.5 3C15.9 3 18.6 8.3 20 15.8C21.4 8.3 24.1 3 27.5 3Z" fill="#FFBC0D"/>
+        </svg>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menüyü Aç">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#menuler">Menüler</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kampanyalar">Kampanyalar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hakkimizda">Hakkımızda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#restoranlar">Restoranlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Tam Ekran Carousel -->
+  <section id="heroCarousel" class="carousel slide position-relative" data-bs-ride="carousel">
+    <!-- Ortadaki Dikey Sarı Çizgi -->
+    <div class="carousel-divider"></div>
+
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="container-fluid h-100 px-4 px-lg-5">
+          <div class="row h-100 align-items-center g-4">
+            <!-- Sol: 2 Satır H1 + Oklar -->
+            <div class="col-lg-6 pe-lg-5">
+              <h1 class="hero-title mb-4">
+                Efsane Big Mac<br>
+                Şimdi Daha Sıcak
+              </h1>
+              <div class="d-flex gap-3">
+                <button class="carousel-arrow-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Önceki">
+                  &#8592;
+                </button>
+                <button class="carousel-arrow-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Sonraki">
+                  &#8594;
+                </button>
+              </div>
+            </div>
+
+            <!-- Sağ: Fotoğraf + Bilgilendirme -->
+            <div class="col-lg-6 ps-lg-5 text-center text-lg-start">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80" alt="Big Mac Menü" class="hero-img mb-3">
+              <div class="info-badge p-3 rounded-end">
+                <h5 class="text-warning fw-bold mb-1">Big Mac™ Menü</h5>
+                <p class="mb-0 text-light-emphasis small text-white-50">
+                  İki kat %100 dana köftesi, özel sosu, taze marulu ve çıtır patatesiyle günün her anında yanında.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="container-fluid h-100 px-4 px-lg-5">
+          <div class="row h-100 align-items-center g-4">
+            <!-- Sol: 2 Satır H1 + Oklar -->
+            <div class="col-lg-6 pe-lg-5">
+              <h1 class="hero-title mb-4">
+                Altın Sarısı Çıtır<br>
+                Patates Keyfi
+              </h1>
+              <div class="d-flex gap-3">
+                <button class="carousel-arrow-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Önceki">
+                  &#8592;
+                </button>
+                <button class="carousel-arrow-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Sonraki">
+                  &#8594;
+                </button>
+              </div>
+            </div>
+
+            <!-- Sağ: Fotoğraf + Bilgilendirme -->
+            <div class="col-lg-6 ps-lg-5 text-center text-lg-start">
+              <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=900&q=80" alt="Çıtır Patates" class="hero-img mb-3">
+              <div class="info-badge p-3 rounded-end">
+                <h5 class="text-warning fw-bold mb-1">Büyük Boy Patates</h5>
+                <p class="mb-0 small text-white-50">
+                  Özenle seçilen patateslerden, tam kıvamında kızartılmış dışı çıtır içi yumuşacık lezzet.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <div class="container-fluid h-100 px-4 px-lg-5">
+          <div class="row h-100 align-items-center g-4">
+            <!-- Sol: 2 Satır H1 + Oklar -->
+            <div class="col-lg-6 pe-lg-5">
+              <h1 class="hero-title mb-4">
+                McCafé ile Güne<br>
+                Taze Başla
+              </h1>
+              <div class="d-flex gap-3">
+                <button class="carousel-arrow-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Önceki">
+                  &#8592;
+                </button>
+                <button class="carousel-arrow-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Sonraki">
+                  &#8594;
+                </button>
+              </div>
+            </div>
+
+            <!-- Sağ: Fotoğraf + Bilgilendirme -->
+            <div class="col-lg-6 ps-lg-5 text-center text-lg-start">
+              <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80" alt="McCafé Latte" class="hero-img mb-3">
+              <div class="info-badge p-3 rounded-end">
+                <h5 class="text-warning fw-bold mb-1">McCafé® Latte</h5>
+                <p class="mb-0 small text-white-50">
+                  %100 Arabica çekirdeklerinden taze çekilmiş espresso ve kadifemsi süt köpüğü.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Bölüm: İnteraktif Burger Menüsü + 4'lü Öneri Kartları -->
+  <section id="menuler" class="burger-section py-5">
+    <div class="container">
+      <!-- İlk Row: İkiye Bölünmüş (col-lg-6 / col-lg-6) -->
+      <div class="row g-4 align-items-center mb-5">
+        <!-- Sol col-6: 5 Yatay Alt Menü + Kırmızı Besin Değeri Kutusu -->
+        <div class="col-lg-6">
+          <div id="burgerTabs" class="d-flex flex-wrap gap-2 mb-4"></div>
+
+          <div class="nutrition-box p-4 text-white">
+            <h2 id="burgerTitle" class="fw-bold mb-2">Big Mac</h2>
+            <p id="burgerDesc" class="mb-4 text-white-50"></p>
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="p-3 rounded bg-black bg-opacity-25">
+                  <small class="d-block text-warning fw-semibold">Kalori</small>
+                  <span id="burgerCalories" class="fs-4 fw-bold">550 kcal</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded bg-black bg-opacity-25">
+                  <small class="d-block text-warning fw-semibold">Protein</small>
+                  <span id="burgerProtein" class="fs-4 fw-bold">25 g</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ col-6: Seçili Hamburger Fotoğrafı + Sağdan Taşan Büyük McDonald's Logosu -->
+        <div class="col-lg-6 position-relative">
+          <svg class="bg-mc-logo" viewBox="0 0 40 34" fill="none" aria-hidden="true">
+            <path d="M27.5 3C32.2 3 36 15.1 36 30H31.2C31.2 17.5 28.8 8.2 26.2 8.2C23.6 8.2 21.8 16.5 21.8 27.5H18.2C18.2 16.5 16.4 8.2 13.8 8.2C11.2 8.2 8.8 17.5 8.8 30H4C4 15.1 7.8 3 12.5 3C15.9 3 18.6 8.3 20 15.8C21.4 8.3 24.1 3 27.5 3Z" fill="#FFBC0D"/>
+          </svg>
+          <img id="burgerPreviewImg" src="" alt="Seçili Hamburger" class="burger-preview-img position-relative z-1">
+        </div>
+      </div>
+
+      <!-- İkinci Row: col-12 Küçük Kartlar Halinde 4'lü Öneri Carousel'i -->
+      <div class="row">
+        <div class="col-12">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="fw-bold mb-0">Önerilen Hamburgerler</h4>
+            <div class="d-flex gap-2">
+              <button id="recPrev" class="carousel-arrow-btn" type="button" aria-label="Önceki Öneriler">&#8592;</button>
+              <button id="recNext" class="carousel-arrow-btn" type="button" aria-label="Sonraki Öneriler">&#8594;</button>
+            </div>
+          </div>
+
+          <div class="recommendations-viewport">
+            <div id="recTrack" class="recommendations-track"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Bölüm: Sarı Arkaplanlı Row (Sol: Logo+Patates+H1+H3, Sağ: Okları Sağ Üstte Carousel) -->
+  <section id="kampanyalar" class="yellow-feature-section py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <!-- Sol col-6 -->
+        <div class="col-lg-6">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <!-- McDonald's Logo -->
+            <svg width="46" height="38" viewBox="0 0 40 34" fill="none" aria-label="McDonald's">
+              <path d="M27.5 3C32.2 3 36 15.1 36 30H31.2C31.2 17.5 28.8 8.2 26.2 8.2C23.6 8.2 21.8 16.5 21.8 27.5H18.2C18.2 16.5 16.4 8.2 13.8 8.2C11.2 8.2 8.8 17.5 8.8 30H4C4 15.1 7.8 3 12.5 3C15.9 3 18.6 8.3 20 15.8C21.4 8.3 24.1 3 27.5 3Z" fill="#DA291C"/>
+            </svg>
+            <!-- Patates Kartonu SVG -->
+            <svg width="38" height="42" viewBox="0 0 38 42" fill="none" aria-label="Patates Kızartması">
+              <rect x="8" y="2" width="4" height="14" rx="1.5" fill="#FFF3B0"/>
+              <rect x="14" y="0" width="4" height="16" rx="1.5" fill="#FFE066"/>
+              <rect x="20" y="3" width="4" height="13" rx="1.5" fill="#FFF3B0"/>
+              <rect x="26" y="1" width="4" height="15" rx="1.5" fill="#FFE066"/>
+              <path d="M5 14H33L29 40H9L5 14Z" fill="#DA291C"/>
+              <path d="M13 24C13 20 16 18 19 18C22 18 25 20 25 24" stroke="#FFBC0D" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h1 class="fw-bolder display-5 mb-2">Çıtır Patates ve Efsane Burgerler</h1>
+          <h3 class="fw-semibold fs-4 text-dark text-opacity-75 mb-0">Sıcak servis, her ısırıkta taze lezzet.</h3>
+        </div>
+
+        <!-- Sağ col-6: Okları Sağ Üstte Carousel -->
+        <div class="col-lg-6">
+          <div id="yellowBurgerCarousel" class="carousel slide position-relative" data-bs-ride="carousel">
+            <div class="position-absolute top-0 end-0 m-2 z-3 d-flex gap-2">
+              <button class="yellow-carousel-btn" type="button" data-bs-target="#yellowBurgerCarousel" data-bs-slide="prev" aria-label="Önceki">&#8592;</button>
+              <button class="yellow-carousel-btn" type="button" data-bs-target="#yellowBurgerCarousel" data-bs-slide="next" aria-label="Sonraki">&#8594;</button>
+            </div>
+            <div class="carousel-inner rounded-4">
+              <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" class="yellow-carousel-img" alt="Burger 1">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80" class="yellow-carousel-img" alt="Burger 2">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=900&q=80" class="yellow-carousel-img" alt="Burger 3">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Bölüm: Türkiye'nin İlk 10 Büyük Şehri (col-4 Arama+Select, col-8 Bilgi+Fotoğraf) -->
+  <section id="restoranlar" class="city-section py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-4">
+          <h4 class="fw-bold mb-3 text-warning">Şehir Seç &amp; Keşfet</h4>
+          <form onsubmit="return false;">
+            <div class="mb-3">
+              <input id="citySearchInput" type="search" class="form-control bg-dark text-white border-secondary" placeholder="Şehir ara...">
+            </div>
+            <div>
+              <select id="citySelect" class="form-select bg-dark text-white border-secondary" aria-label="Şehir Seçiniz"></select>
+            </div>
+          </form>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="row g-3 align-items-center bg-dark p-3 rounded-4 border border-secondary border-opacity-25">
+            <div class="col-md-6">
+              <h3 id="cityTitle" class="fw-bold text-warning mb-2">İstanbul</h3>
+              <p id="cityDesc" class="mb-0 text-white-50"></p>
+            </div>
+            <div class="col-md-6">
+              <img id="cityPhoto" src="" alt="Şehir Fotoğrafı" class="city-photo">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Bölüm: Parallax + Kar Taneli Yuvarlak Köşeli Sarı Alan + Sağda Taşan Çizgi Film Karakteri -->
+  <section id="iletisim" class="parallax-section">
+    <div class="container-fluid px-0">
+      <div class="row align-items-stretch g-0">
+        <!-- Sol col-8: Sütunun Tamamı (Genişlik ve Yükseklik) Sarı, Kar Taneli ve Border-Radiuslu -->
+        <div class="col-lg-8 snow-yellow-card p-4 p-lg-5 d-flex flex-column justify-content-center">
+          <div class="d-flex align-items-center gap-3 mb-3 parallax-item" data-speed="-10">
+            <svg width="42" height="35" viewBox="0 0 40 34" fill="none" aria-label="McDonald's">
+              <path d="M27.5 3C32.2 3 36 15.1 36 30H31.2C31.2 17.5 28.8 8.2 26.2 8.2C23.6 8.2 21.8 16.5 21.8 27.5H18.2C18.2 16.5 16.4 8.2 13.8 8.2C11.2 8.2 8.8 17.5 8.8 30H4C4 15.1 7.8 3 12.5 3C15.9 3 18.6 8.3 20 15.8C21.4 8.3 24.1 3 27.5 3Z" fill="#DA291C"/>
+            </svg>
+            <span class="fw-bold fs-5">Fırsatları Kaçırma!</span>
+          </div>
+
+          <p class="fw-medium mb-4 parallax-item" data-speed="-6">
+            Yeni kampanyalar, özel menüler ve sürpriz indirimlerden ilk senin haberin olsun.
+          </p>
+
+          <div class="d-flex flex-column flex-md-row align-items-stretch align-items-md-center gap-3 parallax-item" data-speed="8">
+            <form class="d-flex flex-grow-1 gap-2" onsubmit="event.preventDefault(); alert('Kaydınız alındı!');">
+              <input type="email" class="form-control border-0 shadow-sm" placeholder="E-posta adresiniz" required>
+              <button type="submit" class="btn btn-dark fw-semibold px-4">Gönder</button>
+            </form>
+            <div class="d-flex gap-2 justify-content-center">
+              <a href="#" class="btn btn-outline-dark btn-sm fw-bold">Instagram</a>
+              <a href="#" class="btn btn-outline-dark btn-sm fw-bold">X</a>
+              <a href="#" class="btn btn-outline-dark btn-sm fw-bold">YouTube</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ col-4: Transparan Çizgi Film Karakteri (Sol sütuna taşar) -->
+        <div class="col-lg-4 d-flex align-items-center justify-content-center justify-content-lg-start py-4">
+          <img
+            src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+            alt="Çizgi Film Karakteri"
+            class="cartoon-mascot parallax-item"
+            data-speed="18">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer: Sarı Çizgi ile Ayrılmış ve Ortalanmış -->
+  <footer class="mc-footer py-4">
+    <div class="container">
+      <p class="text-center text-white-50 mb-0 small">
+        &copy; 2026 McDonald's Türkiye Konsept Sayfası. Tüm hakları saklıdır.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

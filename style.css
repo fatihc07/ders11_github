@@ -1,0 +1,315 @@
+:root {
+  --mc-yellow: #FFBC0D;
+  --mc-red: #DA291C;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #111;
+  color: #fff;
+}
+
+/* Transparan beyaza yakın üst menü */
+.mc-navbar {
+  background-color: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 1030;
+}
+
+.mc-navbar .nav-link {
+  color: #27251F;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.mc-navbar .nav-link:hover {
+  color: var(--mc-red);
+}
+
+/* Tam ekran carousel */
+#heroCarousel,
+#heroCarousel .carousel-inner,
+#heroCarousel .carousel-item {
+  height: 100vh;
+  min-height: 600px;
+}
+
+#heroCarousel .carousel-item {
+  background: radial-gradient(circle at 75% 50%, #2a241e 0%, #121212 70%);
+}
+
+/* Carousel'i tam ortalayan dikey sarı çizgi */
+.carousel-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background-color: var(--mc-yellow);
+  transform: translateX(-50%);
+  z-index: 15;
+  pointer-events: none;
+}
+
+/* Sol taraf H1 ve ok butonları */
+.hero-title {
+  font-size: clamp(2.2rem, 4.2vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.carousel-arrow-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--mc-yellow);
+  background: transparent;
+  color: var(--mc-yellow);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.carousel-arrow-btn:hover {
+  background: var(--mc-yellow);
+  color: #111;
+}
+
+/* Sağ taraf görsel ve bilgilendirme */
+.hero-img {
+  max-height: 52vh;
+  width: auto;
+  max-width: 100%;
+  object-fit: cover;
+  border-radius: 1rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+}
+
+.info-badge {
+  background-color: rgba(255, 188, 13, 0.14);
+  border-left: 3px solid var(--mc-yellow);
+}
+
+@media (max-width: 991.98px) {
+  .carousel-divider {
+    display: none;
+  }
+
+  #heroCarousel,
+  #heroCarousel .carousel-inner,
+  #heroCarousel .carousel-item {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .carousel-item .row {
+    padding-top: 5.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .hero-img {
+    max-height: 34vh;
+  }
+}
+
+/* 2. Bölüm: İnteraktif Burger Menüsü ve Besin Değerleri */
+.burger-section {
+  background-color: #181818;
+  overflow-x: hidden;
+}
+
+.bg-mc-logo {
+  position: absolute;
+  right: -130px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 460px;
+  height: auto;
+  opacity: 0.14;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.burger-tab-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50px;
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.burger-tab-btn:hover,
+.burger-tab-btn.active {
+  background-color: var(--mc-yellow);
+  color: #111;
+  border-color: var(--mc-yellow);
+}
+
+.nutrition-box {
+  background-color: var(--mc-red);
+  border-radius: 1rem;
+  box-shadow: 0 12px 30px rgba(218, 41, 28, 0.3);
+}
+
+.burger-preview-img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 1rem;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* 3. Bölüm: 4'lü Öneri Kartları Carousel */
+.recommendations-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.recommendations-track {
+  display: flex;
+  transition: transform 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: transform;
+}
+
+.rec-card-wrapper {
+  flex: 0 0 25%;
+  padding: 0 0.6rem;
+  box-sizing: border-box;
+}
+
+.rec-card {
+  background-color: #222;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.85rem;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+  height: 100%;
+}
+
+.rec-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--mc-yellow);
+}
+
+.rec-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+@media (max-width: 991.98px) {
+  .rec-card-wrapper {
+    flex: 0 0 50%;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .rec-card-wrapper {
+    flex: 0 0 100%;
+  }
+}
+
+/* 4. Bölüm: Sarı Arkaplanlı Row + Sağ Üstte Okları Olan Carousel */
+.yellow-feature-section {
+  background-color: var(--mc-yellow);
+  color: #111;
+}
+
+.yellow-carousel-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #111;
+  background: rgba(255, 255, 255, 0.85);
+  color: #111;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.yellow-carousel-btn:hover {
+  background: #111;
+  color: var(--mc-yellow);
+}
+
+.yellow-carousel-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 1rem;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* 5. Bölüm: Şehir Arama & Seçimi */
+.city-section {
+  background-color: #141414;
+}
+
+.city-photo {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 1rem;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* 6. Bölüm: Parallax + Kar Taneli Sarı Kart + Taşan Karakter */
+.parallax-section {
+  background-color: #111;
+  overflow-x: hidden;
+}
+
+.snow-yellow-card {
+  background-color: var(--mc-yellow);
+  color: #111;
+  border-radius: 0 120px 120px 0;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.75) 2px, transparent 2.5px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.5) 3.5px, transparent 4px);
+  background-size: 48px 48px, 76px 76px;
+  background-position: 0 0, 24px 24px;
+  box-shadow: 0 20px 45px rgba(255, 188, 13, 0.2);
+}
+
+.parallax-item {
+  transition: transform 0.15s ease-out;
+  will-change: transform;
+}
+
+.cartoon-mascot {
+  max-height: 320px;
+  width: auto;
+  position: relative;
+  z-index: 5;
+  margin-left: -65px;
+  filter: hue-rotate(0deg) saturate(1) drop-shadow(0 16px 24px rgba(0, 0, 0, 0.5));
+  cursor: pointer;
+  transition: filter 0.3s ease, transform 0.25s ease;
+}
+
+.cartoon-mascot:hover {
+  filter: hue-rotate(140deg) saturate(1.5) drop-shadow(0 18px 28px rgba(255, 188, 13, 0.45));
+}
+
+@media (max-width: 991.98px) {
+  .cartoon-mascot {
+    margin-left: 0;
+    max-height: 220px;
+  }
+}
+
+/* Footer */
+.mc-footer {
+  background-color: #0d0d0d;
+  border-top: 4px solid var(--mc-yellow);
+}
