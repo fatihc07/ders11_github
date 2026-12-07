@@ -278,3 +278,11 @@ if (mascotEl) {
   mascotEl.addEventListener("mouseenter", playMascotSound);
   mascotEl.addEventListener("click", playMascotSound);
 }
+
+// 6) Açılış Preloader (5 saniye dönen M logosu)
+const preloaderEl = document.getElementById("mcPreloader");
+if (preloaderEl) {
+  setTimeout(() => {
+    preloaderEl.classList.add("hidden");
+  }, 5000);
+}
