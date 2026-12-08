@@ -1,7 +1,7 @@
 const burgers = [
   {
     name: "Big Mac",
-    calories: "550 kcal",
+    calories: "550 kcalll",
     protein: "25 g",
     desc: "İki kat %100 dana köftesi, özel Big Mac sosu, erimiş peynir ve taze marul.",
     img: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80"
