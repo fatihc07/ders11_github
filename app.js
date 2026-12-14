@@ -3,6 +3,10 @@ const preloaderEl = document.getElementById("mcPreloader");
 if (preloaderEl) {
   setTimeout(() => {
     preloaderEl.classList.add("hidden");
+    const modalEl = document.getElementById("campaignModal");
+    if (modalEl && window.bootstrap) {
+      new bootstrap.Modal(modalEl).show();
+    }
   }, 5000);
 }
 
