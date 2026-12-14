@@ -2,6 +2,13 @@
 
 Bu dosya `./release.sh` çalıştırıldığında otomatik olarak güncellenir ve notlar GitHub Releases sayfasında yayınlanır.
 
+## v1.4.4 - 2026-12-14
+- Kod güncellemeleri ve iyileştirmeler.
+
+## Son Değişiklikler (Sürüm Bekliyor)
+- Sitenin genel arka planı mavi tonlarına (`#0b3b8c` / `#0d47a1`) güncellendi.
+- İlk girişte açılan ve kapatılabilen "1 Alana 1 Bedava!" (`1AL1BEDAVA`) kampanya modalı eklendi.
+
 ## v1.4.3.3 - 2026-12-14
 - Kod güncellemeleri ve iyileştirmeler.
 

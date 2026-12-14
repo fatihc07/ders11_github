@@ -6,8 +6,8 @@
 body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background-color: red;
-  color: yellow;
+  background-color: #0b3b8c;
+  color: #fff;
 }
 
 /* Yılbaşı İndirim Kodu Bannerı */
@@ -52,7 +52,7 @@ body {
 }
 
 #heroCarousel .carousel-item {
-  background: radial-gradient(circle at 75% 50%, #2a241e 0%, #121212 70%);
+  background: radial-gradient(circle at 75% 50%, #1557b0 0%, #082b66 70%);
 }
 
 /* Carousel'i tam ortalayan dikey sarı çizgi */
@@ -133,7 +133,7 @@ body {
 
 /* 2. Bölüm: İnteraktif Burger Menüsü ve Besin Değerleri */
 .burger-section {
-  background-color: #181818;
+  background-color: #0d47a1;
   overflow-x: hidden;
 }
 
@@ -267,7 +267,7 @@ body {
 
 /* 5. Bölüm: Şehir Arama & Seçimi */
 .city-section {
-  background-color: #141414;
+  background-color: #0a367d;
 }
 
 .city-photo {
@@ -280,7 +280,7 @@ body {
 
 /* 6. Bölüm: Parallax + Kar Taneli Sarı Kart + Taşan Karakter */
 .parallax-section {
-  background-color: #111;
+  background-color: #0b3b8c;
   overflow-x: hidden;
 }
 
@@ -325,7 +325,7 @@ body {
 
 /* Footer */
 .mc-footer {
-  background-color: #0d0d0d;
+  background-color: #07285e;
   border-top: 4px solid var(--mc-yellow);
 }
 
@@ -333,7 +333,7 @@ body {
 .mc-preloader {
   position: fixed;
   inset: 0;
-  background-color: #111;
+  background-color: #0b3b8c;
   display: flex;
   align-items: center;
   justify-content: center;
