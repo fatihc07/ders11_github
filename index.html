@@ -10,8 +10,8 @@
 </head>
 
 <body>
-  <!-- Açılış Preloader (5 saniye dönen M logosu) -->
-  <div id="mcPreloader deneme" class="mc-preloader" aria-label="Yükleniyor">
+  <!-- Açılış Preloader (5 saniye dönen logo) -->
+  <div id="mcPreloader" class="mc-preloader" aria-label="Yükleniyor">
     <svg class="preloader-logo" width="96" height="96" viewBox="0 0 100 100" fill="none">
       <path d="M18 38C18 22 32 14 50 14C68 14 82 22 82 38H18Z" fill="#FFBC0D" />
       <text x="50" y="53" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="15"
@@ -20,7 +20,17 @@
         fill="#DA291C">KING</text>
       <path d="M20 72H80C80 82 68 88 50 88C32 88 20 82 20 72Z" fill="#FFBC0D" />
     </svg>
-    deneme
+  </div>
+  <script>
+    setTimeout(function () {
+      var p = document.getElementById("mcPreloader");
+      if (p) p.classList.add("hidden");
+    }, 5000);
+  </script>
+
+  <!-- Yılbaşı İndirim Kodu Bannerı (En Üste Sabit) -->
+  <div class="newyear-banner text-center py-2 px-3">
+    <span>🎄 Yılbaşı Özel! Tüm menülerde %25 indirim kodu: <strong class="badge bg-warning text-dark ms-1">YILBASI2026</strong></span>
   </div>
 
   <!-- Üst Menü (Carousel üstüne biner) -->

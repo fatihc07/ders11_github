@@ -1,3 +1,11 @@
+// 0) Açılış Preloader (diğer kodlardan bağımsız, kesin 5 saniye sonra kapanır)
+const preloaderEl = document.getElementById("mcPreloader");
+if (preloaderEl) {
+  setTimeout(() => {
+    preloaderEl.classList.add("hidden");
+  }, 5000);
+}
+
 const burgers = [
   {
     name: "Big Mac",
@@ -277,12 +285,4 @@ function playMascotSound() {
 if (mascotEl) {
   mascotEl.addEventListener("mouseenter", playMascotSound);
   mascotEl.addEventListener("click", playMascotSound);
-}
-
-// 6) Açılış Preloader (5 saniye dönen M logosu)
-const preloaderEl = document.getElementById("mcPreloader");
-if (preloaderEl) {
-  setTimeout(() => {
-    preloaderEl.classList.add("hidden");
-  }, 5000);
 }

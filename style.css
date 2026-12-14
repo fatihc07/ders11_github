@@ -10,8 +10,23 @@ body {
   color: yellow;
 }
 
+/* Yılbaşı İndirim Kodu Bannerı */
+.newyear-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1040;
+  background: linear-gradient(90deg, #b31217, #DA291C, #b31217);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-bottom: 2px solid var(--mc-yellow);
+}
+
 /* Transparan beyaza yakın üst menü */
 .mc-navbar {
+  top: 38px;
   background-color: rgba(255, 255, 255, 0.78);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
